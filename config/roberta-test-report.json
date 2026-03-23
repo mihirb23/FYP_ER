@@ -1,0 +1,599 @@
+{
+  "totalPairs": 435,
+  "tested": 435,
+  "matches": 5,
+  "nonMatches": 430,
+  "errors": 0,
+  "suspiciousCases": [],
+  "edgeCases": [],
+  "statistics": {
+    "exactCompanyMatchDifferentSymbol": [
+      {
+        "record1": {
+          "company": "Artius II Acquisition Inc.",
+          "security": "Artius II Acquisition Inc. - Class A Ordinary Shares",
+          "symbol": "AACB"
+        },
+        "record2": {
+          "company": "Artius II Acquisition Inc.",
+          "security": "Artius II Acquisition Inc. - Units",
+          "symbol": "AACBU"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 0.7758042216300964,
+          "confidence": "Medium",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": false,
+          "companySimilar": true
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class A Common Stock",
+          "symbol": "GOOGL"
+        },
+        "record2": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class C Capital Stock",
+          "symbol": "GOOG"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 0.5811665058135986,
+          "confidence": "Low",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": false,
+          "companySimilar": true
+        }
+      },
+      {
+        "record1": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 0.8110824227333069,
+          "confidence": "High",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": false,
+          "companySimilar": true
+        }
+      }
+    ],
+    "similarCompanyDifferentSymbol": [
+      {
+        "record1": {
+          "company": "VictoryShares International Free Cash Flow ETF",
+          "security": "VictoryShares International Free Cash Flow ETF",
+          "symbol": "IFLO"
+        },
+        "record2": {
+          "company": "VictoryShares Free Cash Flow ETF",
+          "security": "VictoryShares Free Cash Flow ETF",
+          "symbol": "VFLO"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.8915948867797852,
+          "confidence": "Medium",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": true
+        }
+      }
+    ],
+    "sameSymbol": [
+      {
+        "record1": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Common Stock",
+          "symbol": "AAPL"
+        },
+        "record2": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Class A",
+          "symbol": "AAPL"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 1,
+          "confidence": "High",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": true,
+          "companySimilar": true
+        }
+      },
+      {
+        "record1": {
+          "company": "Tesla Inc.",
+          "security": "Tesla Inc. - Common Stock",
+          "symbol": "TSLA"
+        },
+        "record2": {
+          "company": "Tesla Motors Inc.",
+          "security": "Tesla Motors Inc. - Common Stock",
+          "symbol": "TSLA"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 1,
+          "confidence": "High",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": true,
+          "companySimilar": true
+        }
+      }
+    ],
+    "highConfidenceMatches": [
+      {
+        "record1": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Common Stock",
+          "symbol": "AAPL"
+        },
+        "record2": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Class A",
+          "symbol": "AAPL"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 1,
+          "confidence": "High",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": true,
+          "companySimilar": true
+        }
+      },
+      {
+        "record1": {
+          "company": "Tesla Inc.",
+          "security": "Tesla Inc. - Common Stock",
+          "symbol": "TSLA"
+        },
+        "record2": {
+          "company": "Tesla Motors Inc.",
+          "security": "Tesla Motors Inc. - Common Stock",
+          "symbol": "TSLA"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 1,
+          "confidence": "High",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": true,
+          "companySimilar": true
+        }
+      }
+    ],
+    "lowConfidenceMatches": [
+      {
+        "record1": {
+          "company": "Artius II Acquisition Inc.",
+          "security": "Artius II Acquisition Inc. - Class A Ordinary Shares",
+          "symbol": "AACB"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4438590407371521,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Artius II Acquisition Inc.",
+          "security": "Artius II Acquisition Inc. - Class A Ordinary Shares",
+          "symbol": "AACB"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4721110165119171,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Class A",
+          "symbol": "AAPL"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.48991745710372925,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Apple Inc.",
+          "security": "Apple Inc. - Class A",
+          "symbol": "AAPL"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.48881351947784424,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class A Common Stock",
+          "symbol": "GOOGL"
+        },
+        "record2": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class C Capital Stock",
+          "symbol": "GOOG"
+        },
+        "result": {
+          "prediction": "ITS A MATCH",
+          "probability": 0.5811665058135986,
+          "confidence": "Low",
+          "isMatch": true
+        },
+        "flags": {
+          "companyExactMatch": true,
+          "symbolMatch": false,
+          "companySimilar": true
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class A Common Stock",
+          "symbol": "GOOGL"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4553970992565155,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class A Common Stock",
+          "symbol": "GOOGL"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4434042274951935,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class A Common Stock",
+          "symbol": "GOOGL"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.47935181856155396,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class C Capital Stock",
+          "symbol": "GOOG"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4551265239715576,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class C Capital Stock",
+          "symbol": "GOOG"
+        },
+        "record2": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.47538039088249207,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Alphabet Inc.",
+          "security": "Alphabet Inc. - Class C Capital Stock",
+          "symbol": "GOOG"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.43103399872779846,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Meta Platforms Inc.",
+          "security": "Meta Platforms Inc. - Class A Common Stock",
+          "symbol": "META"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.40257033705711365,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class A",
+          "symbol": "BRK.A"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4489699602127075,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Berkshire Hathaway Inc.",
+          "security": "Berkshire Hathaway Inc. - Class B",
+          "symbol": "BRK.B"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4389382600784302,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Visa Inc.",
+          "security": "Visa Inc. - Class A Common Stock",
+          "symbol": "V"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4328238070011139,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      },
+      {
+        "record1": {
+          "company": "Block Inc.",
+          "security": "Block Inc. - Class A Common Stock",
+          "symbol": "SQ"
+        },
+        "record2": {
+          "company": "Coinbase Global Inc.",
+          "security": "Coinbase Global Inc. - Class A Common Stock",
+          "symbol": "COIN"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.4239993691444397,
+          "confidence": "Low",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": false
+        }
+      }
+    ],
+    "borderlineCases": [
+      {
+        "record1": {
+          "company": "VictoryShares International Free Cash Flow ETF",
+          "security": "VictoryShares International Free Cash Flow ETF",
+          "symbol": "IFLO"
+        },
+        "record2": {
+          "company": "VictoryShares Free Cash Flow ETF",
+          "security": "VictoryShares Free Cash Flow ETF",
+          "symbol": "VFLO"
+        },
+        "result": {
+          "prediction": "ITS NOT A MATCH",
+          "probability": 0.8915948867797852,
+          "confidence": "Medium",
+          "isMatch": false
+        },
+        "flags": {
+          "companyExactMatch": false,
+          "symbolMatch": false,
+          "companySimilar": true
+        },
+        "note": "Both company names and symbols differ (IFLO vs VFLO), requires 90%+ confidence for match. Got 89.2%"
+      }
+    ]
+  }
+}

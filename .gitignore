@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Upload directory
+uploads/
+
+# OS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Data files (if large)
+*.csv
+
+# Trained models (too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/

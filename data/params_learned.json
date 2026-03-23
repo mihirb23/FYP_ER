@@ -1,0 +1,213 @@
+{
+  "model_type": "HYBRID Fellegi-Sunter for NASDAQ",
+  "approach": "Data-driven with smart constraints and validated fallbacks",
+  "lambda_prior": 0.5,
+  "prior_match_weight": 0.0,
+  "feature_thresholds": {
+    "company_jaccard": 0.9,
+    "security_jaccard": 0.36363636363636365,
+    "symbol_jaccard": 0.85,
+    "market_category_jaccard": 0.8,
+    "financial_status_jaccard": 0.8,
+    "company_tfidf": 0.9,
+    "security_tfidf": 0.3875572553672504,
+    "symbol_tfidf": 0.9,
+    "market_category_tfidf": 0.85,
+    "financial_status_tfidf": 0.85
+  },
+  "threshold_methods": {
+    "company_jaccard": "BOUNDED: upper limit (0.90)",
+    "security_jaccard": "LEARNED: ROC optimized",
+    "symbol_jaccard": "FALLBACK: insufficient variation",
+    "market_category_jaccard": "FALLBACK: insufficient variation",
+    "financial_status_jaccard": "FALLBACK: insufficient variation",
+    "company_tfidf": "BOUNDED: upper limit (0.90)",
+    "security_tfidf": "LEARNED: ROC optimized",
+    "symbol_tfidf": "FALLBACK: insufficient variation",
+    "market_category_tfidf": "FALLBACK: insufficient variation",
+    "financial_status_tfidf": "FALLBACK: insufficient variation"
+  },
+  "m_probs": {
+    "company_exact": 0.99,
+    "security_exact": 0.05,
+    "symbol_exact": 0.05,
+    "market_category_exact": 0.9221311475409836,
+    "financial_status_exact": 0.95,
+    "company_jaccard": 0.95,
+    "security_jaccard": 0.7636612021857924,
+    "symbol_jaccard": 0.05,
+    "market_category_jaccard": 0.9221311475409836,
+    "financial_status_jaccard": 0.95,
+    "company_tfidf": 0.95,
+    "security_tfidf": 0.7896174863387978,
+    "symbol_tfidf": 0.05,
+    "market_category_tfidf": 0.9221311475409836,
+    "financial_status_tfidf": 0.95
+  },
+  "u_probs": {
+    "company_exact": 0.01,
+    "security_exact": 0.05,
+    "symbol_exact": 0.05,
+    "market_category_exact": 0.47630070546737213,
+    "financial_status_exact": 0.8799603174603174,
+    "company_jaccard": 0.05,
+    "security_jaccard": 0.3453483245149912,
+    "symbol_jaccard": 0.05,
+    "market_category_jaccard": 0.47630070546737213,
+    "financial_status_jaccard": 0.8799603174603174,
+    "company_tfidf": 0.05,
+    "security_tfidf": 0.33134920634920634,
+    "symbol_tfidf": 0.05,
+    "market_category_tfidf": 0.47630070546737213,
+    "financial_status_tfidf": 0.8799603174603174
+  },
+  "feature_quality": {
+    "company_exact": {
+      "m": 0.99,
+      "u": 0.01,
+      "ratio": 99.0,
+      "weight": 6.6293566200796095,
+      "is_useful": true
+    },
+    "security_exact": {
+      "m": 0.05,
+      "u": 0.05,
+      "ratio": 1.0,
+      "weight": 0,
+      "is_useful": false
+    },
+    "symbol_exact": {
+      "m": 0.05,
+      "u": 0.05,
+      "ratio": 1.0,
+      "weight": 0,
+      "is_useful": false
+    },
+    "market_category_exact": {
+      "m": 0.9221311475409836,
+      "u": 0.47630070546737213,
+      "ratio": 1.9360272553788018,
+      "weight": 0.9530992630066458,
+      "is_useful": true
+    },
+    "financial_status_exact": {
+      "m": 0.95,
+      "u": 0.8799603174603174,
+      "ratio": 1.0795941375422773,
+      "weight": 0.11048904775507566,
+      "is_useful": false
+    },
+    "company_jaccard": {
+      "m": 0.95,
+      "u": 0.05,
+      "ratio": 18.999999999999996,
+      "weight": 4.247927513443585,
+      "is_useful": true
+    },
+    "security_jaccard": {
+      "m": 0.7636612021857924,
+      "u": 0.3453483245149912,
+      "ratio": 2.2112781443439222,
+      "weight": 1.1448805051303228,
+      "is_useful": true
+    },
+    "symbol_jaccard": {
+      "m": 0.05,
+      "u": 0.05,
+      "ratio": 1.0,
+      "weight": 0,
+      "is_useful": false
+    },
+    "market_category_jaccard": {
+      "m": 0.9221311475409836,
+      "u": 0.47630070546737213,
+      "ratio": 1.9360272553788018,
+      "weight": 0.9530992630066458,
+      "is_useful": true
+    },
+    "financial_status_jaccard": {
+      "m": 0.95,
+      "u": 0.8799603174603174,
+      "ratio": 1.0795941375422773,
+      "weight": 0.11048904775507566,
+      "is_useful": false
+    },
+    "company_tfidf": {
+      "m": 0.95,
+      "u": 0.05,
+      "ratio": 18.999999999999996,
+      "weight": 4.247927513443585,
+      "is_useful": true
+    },
+    "security_tfidf": {
+      "m": 0.7896174863387978,
+      "u": 0.33134920634920634,
+      "ratio": 2.383037204279965,
+      "weight": 1.2528014752425007,
+      "is_useful": true
+    },
+    "symbol_tfidf": {
+      "m": 0.05,
+      "u": 0.05,
+      "ratio": 1.0,
+      "weight": 0,
+      "is_useful": false
+    },
+    "market_category_tfidf": {
+      "m": 0.9221311475409836,
+      "u": 0.47630070546737213,
+      "ratio": 1.9360272553788018,
+      "weight": 0.9530992630066458,
+      "is_useful": true
+    },
+    "financial_status_tfidf": {
+      "m": 0.95,
+      "u": 0.8799603174603174,
+      "ratio": 1.0795941375422773,
+      "weight": 0.11048904775507566,
+      "is_useful": false
+    }
+  },
+  "decision_threshold": 0.7,
+  "same_company_threshold": 0.42,
+  "diff_company_threshold": 0.9,
+  "performance": {
+    "test_accuracy": 1.0,
+    "test_precision": 1.0,
+    "test_recall": 1.0,
+    "test_f1": 1.0,
+    "test_auc": 1.0,
+    "test_pr_auc": 1.0,
+    "edge_case_accuracy": 1.0
+  },
+  "dataset_info": {
+    "total_records": 5008,
+    "edge_case_pairs": 1044,
+    "train_pairs": 9800,
+    "val_pairs": 2100,
+    "test_pairs": 2100
+  },
+  "config": {
+    "threshold_bounds": [
+      0.25,
+      0.9
+    ],
+    "probability_bounds": [
+      0.05,
+      0.95
+    ],
+    "laplace_smoothing": "enabled",
+    "fallback_mechanism": "enabled",
+    "all_features_included": true,
+    "symbol_features_kept": true
+  },
+  "notes": [
+    "HYBRID APPROACH: Data-driven learning with smart constraints",
+    "Thresholds learned from ROC curves with bounds [0.25, 0.90]",
+    "Fallbacks tuned for NASDAQ characteristics (company=high, security=low)",
+    "Laplace smoothing applied to m/u estimation",
+    "NO infinity or NaN values in production parameters",
+    "All 15 features included (symbols kept as requested)",
+    "Feature quality validated (m/u ratios calculated)"
+  ]
+}

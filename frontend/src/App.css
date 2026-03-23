@@ -1,0 +1,373 @@
+/* src/App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #fafafa;
+  color: #171717;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 4rem 1.5rem;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  margin-bottom: 4rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  color: #171717;
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  font-weight: 300;
+  color: #737373;
+  margin-bottom: 0.5rem;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: #a3a3a3;
+}
+
+.upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #171717;
+  color: white;
+  border: none;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.upload-btn:hover {
+  background: #404040;
+}
+
+/* Selection Grid */
+.selection-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 1024px) {
+  .selection-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.record-panel {
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 2rem;
+}
+
+.record-panel h2 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #737373;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+/* Search Box */
+.search-box {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #a3a3a3;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  border: 1px solid #d4d4d4;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-box input:focus {
+  border-color: #171717;
+}
+
+/* Record List */
+.record-list {
+  max-height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.record-item {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem;
+  border: 1px solid #e5e5e5;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.record-item:hover {
+  border-color: #a3a3a3;
+}
+
+.record-item.selected {
+  border-color: #171717;
+  background: #fafafa;
+}
+
+.record-company {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.record-meta {
+  font-size: 0.75rem;
+  color: #737373;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #a3a3a3;
+  font-size: 0.875rem;
+}
+
+/* Record Details */
+.record-details {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e5e5;
+  font-size: 0.875rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.record-details span {
+  color: #737373;
+  margin-right: 0.5rem;
+}
+
+/* Compare Section */
+.compare-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.model-selector {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.model-selector label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #171717;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.model-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d4d4d4;
+  background: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.model-select:hover {
+  border-color: #171717;
+}
+
+.model-select:focus {
+  outline: none;
+  border-color: #171717;
+}
+
+.compare-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 3rem;
+  background: #171717;
+  color: white;
+  border: none;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.compare-btn:hover:not(:disabled) {
+  background: #404040;
+}
+
+.compare-btn:disabled {
+  background: #d4d4d4;
+  cursor: not-allowed;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Results Panel */
+.results-panel {
+  background: white;
+  border: 1px solid #e5e5e5;
+  padding: 2rem;
+}
+
+.results-panel h2 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #737373;
+  margin-bottom: 2rem;
+  font-weight: 400;
+}
+
+.match-result {
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-left: 4px solid;
+}
+
+.match-result.match {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.match-result.no-match {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.match-title {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+}
+
+.match-stats {
+  font-size: 0.875rem;
+  color: #737373;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feature-group h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #737373;
+  margin-bottom: 0.75rem;
+  font-weight: 400;
+}
+
+.feature-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.feature-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.match-yes {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.match-no {
+  color: #a3a3a3;
+}
+
+.methodology-text {
+  font-size: 0.875rem;
+  color: #737373;
+  line-height: 1.6;
+}
+
+.ensemble-breakdown {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.ensemble-breakdown h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #0369a1;
+}
